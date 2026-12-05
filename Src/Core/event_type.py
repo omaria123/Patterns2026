@@ -23,3 +23,7 @@ class event_type(StrEnum):
     # Вызовы Web-методов
     WEB_REQUEST = "web_request"
     WEB_RESPONSE = "web_response"
+
+    # Очистка связанных составов 
+    ENTITY_DELETED = "entity_deleted"
+    RECIPE_CLEANUP = "recipe_cleanup"
