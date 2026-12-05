@@ -86,9 +86,6 @@ class reference_service(abstract_service):
                         if isinstance(element, abstract_reference) and element.id != owner_id:
                             if self._is_stored_entity(element):
                                 refs.add(element.id)
-                            else:
-                                # Для составных строк обходим вложенные ссылки
-                                refs.update(self._collect_ref_ids(element, owner_id, visited))
         return refs
 
     def _index_item(self, item: abstract_reference) -> None:
@@ -257,6 +254,7 @@ class reference_service(abstract_service):
             event_type.CRUD_DELETE,
             log_model.create("CRUD", log_type_enum.INFO, f"Удалена сущность {type(existing).__name__} '{existing.name}' ({existing.id})", event_type.CRUD_DELETE)
         )
+        observe_service.create(event_type.ENTITY_DELETED, existing)
         return True
 
     def serialize(self, obj: Any) -> Any:

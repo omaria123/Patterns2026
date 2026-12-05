@@ -2,7 +2,7 @@
   {
     "conversion_factor": 1,
     "base_unit": null,
-    "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+    "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
     "name": "грамм",
     "type": "Src.Models.range_model.range_model"
   },
@@ -11,18 +11,18 @@
     "base_unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+      "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
       "name": "грамм",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "3b3efe18-20f2-458e-a04c-7a84ab302b00",
+    "id": "e957dbd4-8e11-4a12-afa8-c63079592493",
     "name": "килограмм",
     "type": "Src.Models.range_model.range_model"
   },
   {
     "conversion_factor": 1,
     "base_unit": null,
-    "id": "e7721498-b080-4a49-8e15-175abd800679",
+    "id": "9e4f5821-8ac2-424d-9e5f-46a972063c1c",
     "name": "миллилитр",
     "type": "Src.Models.range_model.range_model"
   },
@@ -31,18 +31,18 @@
     "base_unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "e7721498-b080-4a49-8e15-175abd800679",
+      "id": "9e4f5821-8ac2-424d-9e5f-46a972063c1c",
       "name": "миллилитр",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "c9df76bf-4923-4970-b9be-6e05eade41f4",
+    "id": "4d65ca2c-6b66-4fc9-a5a5-d4e3788a362e",
     "name": "литр",
     "type": "Src.Models.range_model.range_model"
   },
   {
     "conversion_factor": 1,
     "base_unit": null,
-    "id": "5ac907a1-14cd-495a-89e5-04481ccf483e",
+    "id": "ad7df12c-4a18-4d6c-99dd-4d0a3528d4fd",
     "name": "штука",
     "type": "Src.Models.range_model.range_model"
   }

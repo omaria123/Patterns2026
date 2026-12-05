@@ -2,7 +2,7 @@
   {
     "full_name": "Мука пшеничная в/с для пиццы",
     "group": {
-      "id": "8c4ea898-74d2-4fe1-b221-3cee49e833cc",
+      "id": "b744d0ef-7313-419c-9aa1-f36d8d83cfdd",
       "name": "Бакалея",
       "type": "Src.Models.group_model.group_model"
     },
@@ -11,76 +11,76 @@
       "base_unit": {
         "conversion_factor": 1,
         "base_unit": null,
-        "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+        "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
         "name": "грамм",
         "type": "Src.Models.range_model.range_model"
       },
-      "id": "3b3efe18-20f2-458e-a04c-7a84ab302b00",
+      "id": "e957dbd4-8e11-4a12-afa8-c63079592493",
       "name": "килограмм",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "745dd845-ea9a-4f21-bce0-1f99a27262f4",
+    "id": "50f9e4db-d96b-4752-9d85-7a462d488b55",
     "name": "Мука пшеничная",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Дрожжи хлебопекарные сухие быстродействующие",
     "group": {
-      "id": "8c4ea898-74d2-4fe1-b221-3cee49e833cc",
+      "id": "b744d0ef-7313-419c-9aa1-f36d8d83cfdd",
       "name": "Бакалея",
       "type": "Src.Models.group_model.group_model"
     },
     "unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+      "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
       "name": "грамм",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "e452fe44-3e5b-40e4-9585-ae28fd9d6036",
+    "id": "4b03704d-ffec-4219-abc5-db4719ec26ee",
     "name": "Дрожжи сухие",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Масло оливковое первого отжима Extra Virgin",
     "group": {
-      "id": "8c4ea898-74d2-4fe1-b221-3cee49e833cc",
+      "id": "b744d0ef-7313-419c-9aa1-f36d8d83cfdd",
       "name": "Бакалея",
       "type": "Src.Models.group_model.group_model"
     },
     "unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "e7721498-b080-4a49-8e15-175abd800679",
+      "id": "9e4f5821-8ac2-424d-9e5f-46a972063c1c",
       "name": "миллилитр",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "3c6f3c73-7427-4476-b85e-024a8b4fcef9",
+    "id": "12e5d083-6b7c-46c4-83fa-d493538a3d82",
     "name": "Масло оливковое",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Соль поваренная пищевая экстра",
     "group": {
-      "id": "8c4ea898-74d2-4fe1-b221-3cee49e833cc",
+      "id": "b744d0ef-7313-419c-9aa1-f36d8d83cfdd",
       "name": "Бакалея",
       "type": "Src.Models.group_model.group_model"
     },
     "unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+      "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
       "name": "грамм",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "b0710e89-3932-488d-8e7f-7e0bb0627ff3",
+    "id": "d16c60cc-ee8d-4bec-8ea0-591af6b2dd27",
     "name": "Соль",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Сыр полутвердый Моцарелла 45%",
     "group": {
-      "id": "f4c790d1-77a5-4fb7-9b50-829a70837f6a",
+      "id": "dbd908c0-c01c-4bef-a4ed-ab58a312214e",
       "name": "Молочная продукция",
       "type": "Src.Models.group_model.group_model"
     },
@@ -89,22 +89,22 @@
       "base_unit": {
         "conversion_factor": 1,
         "base_unit": null,
-        "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+        "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
         "name": "грамм",
         "type": "Src.Models.range_model.range_model"
       },
-      "id": "3b3efe18-20f2-458e-a04c-7a84ab302b00",
+      "id": "e957dbd4-8e11-4a12-afa8-c63079592493",
       "name": "килограмм",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "00b103df-27b9-4a96-bad4-a90bc472aca7",
+    "id": "b866dec9-4cc8-47dd-89a6-387e8abd8ab0",
     "name": "Сыр Моцарелла",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Соус томатный натуральный для пиццы",
     "group": {
-      "id": "4eef84f0-2010-40d3-9bdf-c21cae53e4d1",
+      "id": "e19978ff-d001-432f-9532-eeadf15faaaf",
       "name": "Соусы",
       "type": "Src.Models.group_model.group_model"
     },
@@ -113,69 +113,69 @@
       "base_unit": {
         "conversion_factor": 1,
         "base_unit": null,
-        "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+        "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
         "name": "грамм",
         "type": "Src.Models.range_model.range_model"
       },
-      "id": "3b3efe18-20f2-458e-a04c-7a84ab302b00",
+      "id": "e957dbd4-8e11-4a12-afa8-c63079592493",
       "name": "килограмм",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "487d7525-c6a1-422b-abdc-c8b24c3597ee",
+    "id": "17a6e1b3-a757-4d1d-ad5e-5c7121139365",
     "name": "Томатный соус",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Базилик зеленый свежий листовой",
     "group": {
-      "id": "05f18725-8ba7-46d1-b3bc-9d973d4e9f2b",
+      "id": "b110166e-6041-450d-8374-61c283d070fd",
       "name": "Овощи и зелень",
       "type": "Src.Models.group_model.group_model"
     },
     "unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "df7a4e90-ca47-4df8-924e-62667df5e4aa",
+      "id": "f336de4e-feab-4520-8b9c-941b48e1aae8",
       "name": "грамм",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "037c281d-a311-4e30-85b1-5a06c185e09c",
+    "id": "c78ef042-068f-40f1-aa85-4c415f83fd04",
     "name": "Базилик свежий",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Пицца Маргарита классическая 30 см",
     "group": {
-      "id": "8b71a871-d95b-4d91-a136-00ddff57fdad",
+      "id": "7f1236f0-152d-4969-99e1-8c15a8e7e544",
       "name": "Готовые блюда",
       "type": "Src.Models.group_model.group_model"
     },
     "unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "5ac907a1-14cd-495a-89e5-04481ccf483e",
+      "id": "ad7df12c-4a18-4d6c-99dd-4d0a3528d4fd",
       "name": "штука",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "180b0f9a-d053-42a9-a5c1-0f0818265690",
+    "id": "c49c93b5-fb0f-4c42-a033-26f20dd496a2",
     "name": "Пицца Маргарита",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   },
   {
     "full_name": "Коробка картонная под пиццу 30х30 см",
     "group": {
-      "id": "fd4adc74-8b49-4e8a-b0e6-ed14be3ba055",
+      "id": "4830d3e3-f503-4d0e-b987-0eac224757f9",
       "name": "Упаковка",
       "type": "Src.Models.group_model.group_model"
     },
     "unit": {
       "conversion_factor": 1,
       "base_unit": null,
-      "id": "5ac907a1-14cd-495a-89e5-04481ccf483e",
+      "id": "ad7df12c-4a18-4d6c-99dd-4d0a3528d4fd",
       "name": "штука",
       "type": "Src.Models.range_model.range_model"
     },
-    "id": "c087f2db-3c59-4dc3-84e9-92ba75e278bc",
+    "id": "c3610403-4285-4902-9983-94b5cacff71f",
     "name": "Коробка для пиццы",
     "type": "Src.Models.nomenclature_model.nomenclature_model"
   }

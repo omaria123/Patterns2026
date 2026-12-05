@@ -20,6 +20,7 @@ from Src.Dtos.log_type_enum import log_type_enum
 from Src.Logics.observe_service import observe_service
 from Src.Models.log_model import log_model
 from Src.Logics.file_logger_observer import file_logger_observer
+from Src.Logics.recipe_cleanup_observer import recipe_cleanup_observer
 
 app = connexion.FlaskApp(__name__, specification_dir="./")
 service: reference_service | None = None
@@ -36,6 +37,7 @@ def init_app():
     storage = storage_manager()
     if not storage.is_loaded:
         storage.convert(sm.settings)
+    observe_service.add(recipe_cleanup_observer(storage))
     service = reference_service(storage)
     osv_service = turnover_service(storage)
 

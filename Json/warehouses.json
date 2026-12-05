@@ -1,13 +1,13 @@
 [
   {
     "address": "г. Москва, ул. Производственная, д. 5",
-    "id": "8416de75-be47-406f-9f33-9891d1f9fe20",
+    "id": "dd970742-3a20-4f31-9918-b308fd293bc4",
     "name": "Центральный склад цеха",
     "type": "Src.Models.warehouse_model.warehouse_model"
   },
   {
     "address": "г. Москва, ул. Ленина, д. 10",
-    "id": "f6b29160-5752-4941-8e78-90466a6fcec7",
+    "id": "cf471de4-8164-407d-9589-b66eb0843195",
     "name": "Склад ресторана №1",
     "type": "Src.Models.warehouse_model.warehouse_model"
   }
